@@ -1,0 +1,25 @@
+{
+  "name": "pay-per-use-skeleton",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --experimental-strip-types scripts/dev.ts",
+    "test": "node --experimental-strip-types --test --test-reporter=spec test/flow.test.ts",
+    "verify": "node --experimental-strip-types scripts/verify-launch.ts",
+    "funnel": "node --experimental-strip-types scripts/funnel.ts",
+    "refund": "node --experimental-strip-types scripts/refund.ts",
+    "typecheck": "tsc --noEmit",
+    "assets": "node --experimental-strip-types scripts/render-og.ts",
+    "dev:wrangler": "wrangler dev --local --port 47231 --ip 0.0.0.0",
+    "db:migrate:local": "wrangler d1 migrations apply seasonal-studio --local",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "wrangler": "^4.54.0"
+  }
+}

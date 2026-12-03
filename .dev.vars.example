@@ -1,0 +1,22 @@
+# Copy to .dev.vars for `wrangler dev`. Leave values empty until you have them.
+# Never commit .dev.vars. Never put live keys in while PAYMENT_MODE=test.
+
+PAYMENT_MODE=test
+ALERT_WEBHOOK_URL=
+
+# Waffo test API key (Dashboard → API & Development). PKCS8 or PKCS1 PEM.
+WAFFO_MERCHANT_ID=
+WAFFO_PRIVATE_KEY=
+WAFFO_PRODUCT_ID=
+WAFFO_STORE_ID=
+# Dashboard → Settings → Webhooks → Test public key (PEM).
+WAFFO_WEBHOOK_PUBLIC_KEY=
+
+# PayPal sandbox app.
+PAYPAL_CLIENT_ID=
+PAYPAL_CLIENT_SECRET=
+PAYPAL_WEBHOOK_ID=
+
+# Used only after you point src/payments/card.ts at Stripe.
+STRIPE_SECRET_KEY=
+STRIPE_WEBHOOK_SECRET=
